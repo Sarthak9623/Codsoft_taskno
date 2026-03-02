@@ -1,0 +1,9 @@
+AgriCropworkshop Project name
+800677148140- project number
+agricropworkshop - project id
+
+
+echo PROJECT_ID=agricropworkshop >.env
+echo LOCATION=asia-south2 >> .env
+echo MODEL=gemini-1.5-pro-002 >> .env
+

@@ -1,0 +1,88 @@
+https://notepad.pw/un-123
+ 1  whoami 
+    2  apt update
+    3  apt install apache2
+    4  cat > index.html
+    5  cp index.html /var/www/html/
+    6  ls /var/www/html/
+    7  systemctl restart apache2
+    8  systemctl enable apache2
+    9  curl localhost
+whoami
+
+
+simple-app/app.py
+
+from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=8080)
+
+
+simple-app/templates/index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: #f4f4f9;
+        }
+        header {
+            background-color: #020e1a;
+            color: white;
+            padding: 10px 0;
+        }
+        header h1 {
+            margin: 0;
+        }
+        main {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to UNNATI version 1</h1>
+    </header>
+    <main>
+        <h2>Hello World</h2>
+        <p>This is my Flask application.</p>
+    </main>
+</body>
+</html>
+====================
+13  apt install python3-pip python3-venv
+   16  python3
+   17  mkdir /simple-app
+   18  cat > /simple-app/app.py
+   19  python3 app.py
+   20  python3 /simple-app/app.py 
+   21  pip install flask
+   22  pip3 install flask
+   23  mkdir /simple-app/templates
+   24  cat > /simple-app/templates/
+   25  cat > /simple-app/templates/index.html
+   26  python3 /simple-app/app.py 
+   27  pip install flask
+   28  python3 -m venv 
+   29  history 
+   30  python3 -m venv .
+   31  pip install flask
+   32  python3 -m venv env
+   33  source env/bin/activate
+   34  pip install flask
+   35  python3 /simple-app/app.py 
